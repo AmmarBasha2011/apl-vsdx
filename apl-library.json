@@ -1,0 +1,20 @@
+{
+  "name": "vsdx",
+  "package": "vsdx",
+  "version": "1.0.0",
+  "title": "مكتبة vsdx — مكتبة vsdx للغة APL للغة APL",
+  "description": "مكتبة vsdx للغة APL. كلمات عربية للغة APL تلف حزمة vsdx.",
+  "entry": "vsdx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vsdx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vsdx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vsdx"
+}
