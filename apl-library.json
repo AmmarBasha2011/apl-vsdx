@@ -3,7 +3,7 @@
  "package": "vsdx",
  "version": "1.0.0",
  "title": "مكتبة vsdx للغة APL",
- "description": "مكتبة vsdx للغة APL. كلمات عربية للغة APL تلف حزمة vsdx.",
+ "description": "تعديل ملفات رسومات Visio بأسماء عربية: الصفحات والأشكال.",
  "entry": "vsdx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
